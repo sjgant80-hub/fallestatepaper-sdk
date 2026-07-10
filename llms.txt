@@ -1,0 +1,8 @@
+# fallestatepaper-sdk
+
+> FallEstatePaper SDK · sovereign
+
+Canonical URL: https://sjgant80-hub.github.io/fallestatepaper-sdk/
+Publisher: AI-Native Solutions · https://ai-nativesolutions.com
+Registry: https://sjgant80-hub.github.io/fallmarket/listing.html?id=fallestatepaper-sdk
+License: MIT
